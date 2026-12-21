@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CR Win Tracker</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:24px 16px;
+ background:#101629;color:white;
+ font-family:Arial,sans-serif;
+}
+main{max-width:600px;margin:auto}
+h1{text-align:center;color:#ffd45c}
+.subtitle{text-align:center;color:#aab5d0}
+.card{
+ background:#202c48;padding:20px;
+ border-radius:18px;margin:18px 0;
+}
+input,button{
+ width:100%;padding:14px;border:0;
+ border-radius:10px;font-size:16px;
+ margin-top:10px;
+}
+input{background:#101629;color:white}
+button{
+ background:#eebd43;color:#171b28;
+ font-weight:bold;cursor:pointer;
+}
+.stat{display:flex;justify-content:space-between;
+ padding:12px 0;border-bottom:1px solid #394765}
+.small{color:#aab5d0;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<h1>👑 CR WIN TRACKER</h1>
+<p class="subtitle">Твои самые крутые победы</p>
+
+<div class="card">
+<h2>⚔️ Твой профиль</h2>
+<p>Игрок: <b>#GU9R0VP8Y</b></p>
+<div class="stat"><span>Победы</span><b>—</b></div>
+<div class="stat"><span>Поражения</span><b>—</b></div>
+<div class="stat"><span>Сильные соперники</span><b>—</b></div>
+</div>
+
+<div class="card">
+<h2>🏆 История побед</h2>
+<p class="small">Здесь появятся побеждённые игроки.</p>
+<div id="battles">Ожидание подключения API...</div>
+</div>
+
+<div class="card">
+<h2>🔥 Легендарные победы</h2>
+<div id="legend">Пока нет загруженных боёв.</div>
+</div>
+
+<p class="small" style="text-align:center">
+Clash Royale Win Tracker · Fan project
+</p>
+</main>
+</body>
+</html>
